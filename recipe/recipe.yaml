@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.12"
-  version: "1.5.2.20261217"
+  version: "1.5.2.20261224"
 
 package:
   name: types-rasterio
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-rasterio/types_rasterio-${{ version }}.tar.gz
-  sha256: 9fc5c3de4a2642a7383788a4d01d28480f9da2caa0fb19fc604a47f1763e069e
+  sha256: 1eecae65f58982239eb938121246a5f6b8332d71b0ccba4571c50b13bc77ab80
 
 build:
   number: 0
